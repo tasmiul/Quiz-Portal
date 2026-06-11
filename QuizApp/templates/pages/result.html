@@ -1,0 +1,21 @@
+{% extends 'base/base.html' %} {% block content %}
+
+<div class="card">
+  <div class="card-body text-center">
+    <h2>Quiz Result</h2>
+
+    <hr />
+
+    <h4>Your Score : {{ result.score }}</h4>
+
+    <h4>Your Position : {{ rank }}</h4>
+
+    <h5>Total Participants : {{ total_participants }}</h5>
+
+    <a href="{% url 'dashboard' %}" class="btn btn-primary mt-3">
+      Back To Dashboard
+    </a>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,41 @@
+<div class="d-flex flex-column p-3 text-white vh-100">
+  <h3 class="text-center mb-4">Quiz Portal</h3>
+
+  <hr />
+
+  <ul class="nav nav-pills flex-column mb-auto">
+    <li class="nav-item mb-2">
+      <a href="{% url 'dashboard' %}" class="nav-link text-white">
+        Dashboard
+      </a>
+    </li>
+
+    <li class="nav-item mb-2">
+      <a href="{% url 'participant' %}" class="nav-link text-white">
+        Participant
+      </a>
+    </li>
+
+    <li class="nav-item mb-2">
+      <a href="{% url 'add_quiz' %}" class="nav-link text-white">
+        Add Quiz
+      </a>
+    </li>
+
+    <li class="nav-item mb-2">
+      <a href="{% url 'add_question' %}" class="nav-link text-white">
+        Add Question
+      </a>
+    </li>
+
+    <li class="nav-item mb-2">
+      <a href="{% url 'add_option' %}" class="nav-link text-white">
+        Add Option
+      </a>
+    </li>
+
+    <li class="nav-item">
+      <a href="{% url 'logout' %}" class="nav-link text-danger"> Logout </a>
+    </li>
+  </ul>
+</div>
